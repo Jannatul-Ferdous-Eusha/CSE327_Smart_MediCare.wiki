@@ -2,8 +2,8 @@
 
 ## Use Case 1
 
-**Use Case Name**: User wants to log in to use the system
-**Actor:** User
+**Use Case Name**: User wants to log in to use the system <br>
+**Actor:** User <br>
 **Description:**
 
 * Sign in or log in to the system
