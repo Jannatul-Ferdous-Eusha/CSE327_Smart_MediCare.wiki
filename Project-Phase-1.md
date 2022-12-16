@@ -5,15 +5,9 @@
 Smart MediCare system is a computerized web application system designed and programmed to deal with everyday operations taking place. The program can show the hospital list, staff list, doctor list, vacant beds, records, and billings. It also maintains information such as ward id, cabin id, CCU id, ICU id, staff in charge, and all types of special wards and cabins. The purpose of the project is to show vacant seats in the hospital with hospital lists and locations and other important tasks are to ensure efficient healthcare service by booking hospital beds. This system develops a user-friendly, simple, fast, time-consuming, and effective system. The project outlines all the processes followed to come up with an application that is from analysis to testing the system. 
 
 ## Features
-•	Available seats
-•	Available ICU
-•	Seat booking
-•	Doctor’s appointment
-•	ICU requirement filtering
-•	Location-based search
-•	Payment system
-•	Admin panel
-•	User Panel
+* Available Seats
+* Available ICUs
+
 
 ## Functional Requirements
 
