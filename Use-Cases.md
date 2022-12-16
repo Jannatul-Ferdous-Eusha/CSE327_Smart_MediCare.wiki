@@ -1,9 +1,11 @@
 # Use Cases
 
 ## Use Case 1
+
 **Use Case Name**: User wants to log in to use the system
 **Actor:** User
 **Description:**
+
 * Sign in or log in to the system
 * Check user id and password for authentication
 * Save ID and password
