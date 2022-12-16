@@ -7,7 +7,13 @@ Smart MediCare system is a computerized web application system designed and prog
 ## Features
 * Available Seats
 * Available ICUs
-
+* Seat booking
+* Doctor's Appointment
+* ICU requirement filtering
+* Location-Based Search
+* Payment System
+* Admin Panel
+* User panel
 
 ## Functional Requirements
 
